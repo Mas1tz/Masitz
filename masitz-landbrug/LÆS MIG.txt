@@ -1,0 +1,42 @@
+MASITZ LANDBRUG
+
+1. LÆG SIDEN OP (GitHub + Vercel)
+   - Læg filerne op i dit GitHub-repo. De skal være pakket ud, og repoet skal helst være Private.
+   - Vercel: Add New -> Project -> vælg repoet.
+   - Root Directory: ligger vercel.json forrest i repoet, så lad "./" stå.
+     Ligger den i en mappe, så vælg den mappe (masitz-landbrug).
+   - Application Preset: Other. Rør ikke resten, og tryk Deploy.
+   - DATABASEN: åbn projektet -> Storage -> Create Database -> Upstash for Redis.
+     Vælg Frankfurt, hvis du kan, og tryk Connect til projektet.
+   - Deployments -> de tre prikker ved den øverste -> Redeploy. Ellers kan siden ikke se databasen.
+   - Står der "Databasen mangler" på siden, er det de to sidste punkter, der mangler.
+   - Eget domæne: Settings -> Domains.
+   - Hobby hos Vercel er kun til privat brug. Skal gården bruge siden i hverdagen, så spørg Vercel,
+     eller skift til Pro.
+
+2. FØR DEN BRUGES RIGTIGT
+   - Åbn public/js/udbyder.js, og skriv dit navn, mail, adresse og evt. CVR. Det står under Kontakt og
+     Privatliv, og loven kræver, at man kan se, hvem der står bag.
+   - Gården skal have en databehandleraftale med Vercel og med Upstash (søg efter "DPA" på deres sider).
+   - Teksterne i bunden er et godt udgangspunkt, men få dem læst igennem af en, der kender reglerne.
+
+3. KOM I GANG
+   - Tryk "Opret som administrator", og skriv navnet på landbruget.
+   - GEM gendannelseskoden. Den er eneste vej ind, hvis administratoren glemmer sin kode.
+   - Følg de fire trin på skærmen: gårde, vagter, medarbejdere, ugeplan.
+   - På telefonen: åbn siden, og vælg "Føj til hjemmeskærm". Så ligger den som en app.
+
+SÅDAN VIRKER DET
+   - Uret ligger på serveren. Det kører videre, selv om telefonen er slukket, og stopper selv efter 12 timer
+     (kan ændres), eller når en administrator lukker personens adgang.
+   - Ugeplanen laver sig selv fire uger frem. Dagen låses to dage før, så den 30. kan senest rettes den 28.
+     Er nogen syg, kan der stadig sættes en afløser på.
+   - Hver gård har sine egne data. Man kan kun komme ind på en gård med gårdkoden og en godkendelse.
+
+NÅR DU OPDATERER SIDEN SENERE
+   Alt ligger i databasen og ikke i mappen. Læg de nye filer i DET SAMME repo, så er det der stadig.
+   Slet ikke databasen under Storage. Så er alt væk.
+   Hent en kopi en gang imellem: Indstillinger -> Data.
+
+PRØV DEN PÅ DIN EGEN COMPUTER
+   npm start   -> http://localhost:8888

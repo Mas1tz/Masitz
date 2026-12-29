@@ -1,0 +1,8 @@
+{
+  "name": "masitz-landbrug",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": { "start": "node lokal.mjs" }
+}
