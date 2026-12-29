@@ -1,0 +1,35 @@
+MASITZ LANDBRUG
+
+1. LÆG SIDEN OP
+   - Log ind på netlify.com, og lav en NY side.
+   - Træk HELE mappen "masitz-landbrug" ind. Ikke kun "public".
+   - Er siden privat fra start, så gør den offentlig i Netlify.
+   - Står der "Siden svarer ikke", blev serverdelen ikke bygget. Installér Node.js fra nodejs.org,
+     dobbeltklik på UDGIV.bat, og vælg din side.
+   - Eget domæne: Domain management -> Add a domain.
+
+2. FØR DEN BRUGES RIGTIGT
+   - Åbn public/js/udbyder.js, og skriv dit navn, mail, adresse og evt. CVR. Det står under Kontakt og
+     Privatliv, og loven kræver, at man kan se, hvem der står bag.
+   - Gården og Netlify skal have en databehandleraftale (Netlify har en færdig: "DPA").
+   - Teksterne i bunden er et godt udgangspunkt, men få dem læst igennem af en, der kender reglerne.
+
+3. KOM I GANG
+   - Tryk "Opret som administrator", og skriv navnet på landbruget.
+   - GEM gendannelseskoden. Den er eneste vej ind, hvis administratoren glemmer sin kode.
+   - Følg de fire trin på skærmen: gårde, vagter, medarbejdere, ugeplan.
+   - På telefonen: åbn siden, og vælg "Føj til hjemmeskærm". Så ligger den som en app.
+
+SÅDAN VIRKER DET
+   - Uret ligger på serveren. Det kører videre, selv om telefonen er slukket, og stopper selv efter 12 timer
+     (kan ændres), eller når en administrator lukker personens adgang.
+   - Ugeplanen laver sig selv fire uger frem. Dagen låses to dage før, så den 30. kan senest rettes den 28.
+     Er nogen syg, kan der stadig sættes en afløser på.
+   - Hver gård har sine egne data. Man kan kun komme ind på en gård med gårdkoden og en godkendelse.
+
+NÅR DU OPDATERER SIDEN SENERE
+   Alt ligger hos Netlify og ikke i mappen. Læg den nye udgave op på DEN SAMME side, så er det der stadig.
+   Hent en kopi en gang imellem: Indstillinger -> Data.
+
+PRØV DEN PÅ DIN EGEN COMPUTER
+   npm install   og så   npm start   -> http://localhost:8888
